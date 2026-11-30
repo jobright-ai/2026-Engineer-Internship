@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[WGI](https://wginc.com)** | **[Intern - Transportation Roadway Summer 2027](https://jobright.ai/jobs/info/6aa077823b5aa83237b0954d?utm_campaign=1048&utm_source=git)** | Jacksonville, FL, United States | On Site | Nov 29 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Stormwater Program Intern](https://jobright.ai/jobs/info/6b0d266b2899ca3847386c66?utm_campaign=1048&utm_source=git)** | Des Moines, IA, United States | On Site | Nov 29 |
 | **[Commonwealth of Kentucky](https://careers.ky.gov/)** | **[Team Kentucky Internship Program - Transportation - Department of Highways](https://jobright.ai/jobs/info/6afe04fd0cde47528ec10f76?utm_campaign=1048&utm_source=git)** | Frankfort, KY, United States | On Site | Nov 29 |
 | **[SeaWorld Parks & Entertainment](https://unitedparks.com/)** | **[Summer Internship - Design & Engineering](https://jobright.ai/jobs/info/6b0d1cf673801517ffcc3d2c?utm_campaign=1048&utm_source=git)** | Orlando, Florida, United States | On Site | Nov 29 |
@@ -65,19 +66,19 @@ For a complete list, click the following sortable link below:
 | **[Nutrien](https://www.nutrien.com/)** | **[Co-op, Civil Engineering](https://jobright.ai/jobs/info/6ac8e6d6fe8f33a85d501403?utm_campaign=1048&utm_source=git)** | Saskatoon, SK, Canada | On Site | Nov 29 |
 | **[University of Michigan](https://umich.edu)** | **[2027 Aspirnaut Summer Research Internship Program at U-M](https://jobright.ai/jobs/info/6b0d03414ecd54c2a7ec7362?utm_campaign=1048&utm_source=git)** | Ann Arbor, MI, United States | On Site | Nov 29 |
 | **[ByteDance](http://bytedance.com)** | **[Research Scientist Intern (Multi-modal Agentic Databases) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6ac2b9f5064da25272e0d470?utm_campaign=1048&utm_source=git)** | Seattle, WA, United States | On Site | Nov 29 |
-| **[Thomas & Hutton](http://thomasandhutton.com)** | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa16e973272060a8e3efb1b?utm_campaign=1048&utm_source=git)** | Durham, NC, United States | On Site | Nov 29 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa85c2d3a9f0a4fe6f18cbb?utm_campaign=1048&utm_source=git)** | Statesboro, GA, United States | On Site | Nov 29 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab12c7ef9692ca98b048007?utm_campaign=1048&utm_source=git)** | Greenville, SC, United States | On Site | Nov 29 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ad8e969950ef68d5184b5ea?utm_campaign=1048&utm_source=git)** | Brunswick, GA, United States | On Site | Nov 29 |
+| **[Thomas & Hutton](http://thomasandhutton.com)** | **[Civil Design Intern](https://jobright.ai/jobs/info/6ad8e969950ef68d5184b5ea?utm_campaign=1048&utm_source=git)** | Brunswick, GA, United States | On Site | Nov 29 |
+| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aabe0433d96632d741a8092?utm_campaign=1048&utm_source=git)** | Nashville, TN, United States | On Site | Nov 29 |
 | ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6abbe9aa92b2612ef0f8b8eb?utm_campaign=1048&utm_source=git)** | Jacksonville, FL, United States | On Site | Nov 29 |
+| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab12c7ef9692ca98b048007?utm_campaign=1048&utm_source=git)** | Greenville, SC, United States | On Site | Nov 29 |
+| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa85c2d3a9f0a4fe6f18cbb?utm_campaign=1048&utm_source=git)** | Statesboro, GA, United States | On Site | Nov 29 |
+| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6abcff63064da25272dfaeb0?utm_campaign=1048&utm_source=git)** | Myrtle Beach, SC, United States | On Site | Nov 29 |
 | ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab43171d2f5fbd604be2049?utm_campaign=1048&utm_source=git)** | Orlando, FL, United States | On Site | Nov 29 |
 | ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa85c36930bff471a2a6cc3?utm_campaign=1048&utm_source=git)** | Savannah, GA, United States | On Site | Nov 29 |
 | ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab28a8e8254c44790e5591b?utm_campaign=1048&utm_source=git)** | Chamblee, GA, United States | On Site | Nov 29 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6a9ad708fe45b8490f6048f3?utm_campaign=1048&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 29 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aabe0433d96632d741a8092?utm_campaign=1048&utm_source=git)** | Nashville, TN, United States | On Site | Nov 29 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa16e93ef23570cae243c98?utm_campaign=1048&utm_source=git)** | Columbia, SC, United States | On Site | Nov 29 |
 | ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab28a8a1e4847ddae914b14?utm_campaign=1048&utm_source=git)** | Buford, GA, United States | On Site | Nov 29 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6abcff63064da25272dfaeb0?utm_campaign=1048&utm_source=git)** | Myrtle Beach, SC, United States | On Site | Nov 29 |
+| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa16e973272060a8e3efb1b?utm_campaign=1048&utm_source=git)** | Durham, NC, United States | On Site | Nov 29 |
+| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6a9ad708fe45b8490f6048f3?utm_campaign=1048&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 29 |
+| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa16e93ef23570cae243c98?utm_campaign=1048&utm_source=git)** | Columbia, SC, United States | On Site | Nov 29 |
 | **[Harbinger](https://harbingermotors.com)** | **[Intern, Powertrain Manufacturing](https://jobright.ai/jobs/info/6a9cd52a75edfa11b470eb21?utm_campaign=1048&utm_source=git)** | Garden Grove, CA, United States | On Site | Nov 29 |
 | **[ByteDance](http://bytedance.com)** | **[Research Intern (SDN Traffic Intelligence & Control) - 2026 Start (PhD)](https://jobright.ai/jobs/info/6ac29dec0e027c0f3b3a53f6?utm_campaign=1048&utm_source=git)** | Seattle, WA, United States | On Site | Nov 29 |
 | **[Heron Power](https://www.heronpower.com)** | **[Intern, Supply Chain Management (Co-op)](https://jobright.ai/jobs/info/6b0cdc632baa9fb07ea4d24c?utm_campaign=1048&utm_source=git)** | Scotts Valley, CA, United States | On Site | Nov 29 |
@@ -122,12 +123,12 @@ For a complete list, click the following sortable link below:
 | **[Black & Veatch](http://bv.com/Home)** | **[Structural Engineer Intern, Substation (West Region) Job Details / Black & Veatch Family of Companies](https://jobright.ai/jobs/info/6ac44a7f4ac55253f5d7210e?utm_campaign=1048&utm_source=git)** | Greenwood Village, CO, United States | On Site | Nov 29 |
 | **[Mass. Electric Construction Co.](http://www.masselec.com/)** | **[Field/Office Engineer Intern - MEC Industrial (Summer 2027)](https://jobright.ai/jobs/info/6a9aa7c590a313642c65601e?utm_campaign=1048&utm_source=git)** | Springfield, IL, United States | On Site | Nov 29 |
 | **[Delek US](http://www.delekus.com/about-us)** | **[Process Engineering Intern](https://jobright.ai/jobs/info/6af862384ddfc50167b97a08?utm_campaign=1048&utm_source=git)** | El Dorado, AR, United States | On Site | Nov 29 |
-| **[Tencent](https://www.tencent.com/)** | **[Cloud Media Services Intern](https://jobright.ai/jobs/info/6ab6c3c2d85922de20ce6bd6?utm_campaign=1048&utm_source=git)** | Palo Alto, CA, United States | On Site | Nov 29 |
-| ↳ | **[Cloud Media Services Intern](https://jobright.ai/jobs/info/6ab6c3bfd85922de20ce6bd2?utm_campaign=1048&utm_source=git)** | Palo Alto, CA, United States | On Site | Nov 29 |
-| **[Swinerton](http://www.swinerton.com)** | **[Project Engineer Intern](https://jobright.ai/jobs/info/6a9a799c90a313642c6558fb?utm_campaign=1048&utm_source=git)** | Concord, California, United States | On Site | Nov 29 |
+| **[Tencent](https://www.tencent.com/)** | **[Cloud Media Services Intern](https://jobright.ai/jobs/info/6ab6c3bfd85922de20ce6bd2?utm_campaign=1048&utm_source=git)** | Palo Alto, CA, United States | On Site | Nov 29 |
+| ↳ | **[Cloud Media Services Intern](https://jobright.ai/jobs/info/6ab6c3c2d85922de20ce6bd6?utm_campaign=1048&utm_source=git)** | Palo Alto, CA, United States | On Site | Nov 29 |
+| **[Swinerton](http://www.swinerton.com)** | **[Project Engineer Intern](https://jobright.ai/jobs/info/6a9a74d890a313642c65589f?utm_campaign=1048&utm_source=git)** | Concord, California, United States | On Site | Nov 29 |
 | **[Marvell Technology](https://www.marvell.com)** | **[IC Validation Engineer Intern, MS - Summer 2027](https://jobright.ai/jobs/info/6a9b6d54d5ff1f3f1c39f13a?utm_campaign=1048&utm_source=git)** | Santa Clara, CA, United States | On Site | Nov 29 |
 | ↳ | **[Functional Validation Intern, BS - Summer 2027](https://jobright.ai/jobs/info/6a9b6d582cdc5958f53ec4f1?utm_campaign=1048&utm_source=git)** | Westborough, MA, United States | On Site | Nov 29 |
-| **[AFB International](http://afbinternational.com)** | **[Engineering Intern](https://jobright.ai/jobs/info/6aabf9a43e3ce93970c7af29?utm_campaign=1048&utm_source=git)** | Aurora, MO, United States | On Site | Nov 29 |
+| **[AFB International](http://afbinternational.com)** | **[Engineering Intern](https://jobright.ai/jobs/info/6aabf834636cddf7396f1783?utm_campaign=1048&utm_source=git)** | Aurora, MO, United States | On Site | Nov 29 |
 | **[STV](http://www.stvinc.com/)** | **[Civil Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6aad99a90ebc8fb2313ea832?utm_campaign=1048&utm_source=git)** | Louisville, KY, United States | Hybrid | Nov 29 |
 | **[Kiewit](http://www.kiewit.com)** | **[Field Engineer Intern - Heavy Civil - Central District (Summer 2027)](https://jobright.ai/jobs/info/6ad3ac2a25289a0b3bf5b2eb?utm_campaign=1048&utm_source=git)** | Marshall, MN, United States | On Site | Nov 29 |
 | **[Paradies Lagardère](https://www.paradieslagardere.com/)** | **[Design and Construction Intern](https://jobright.ai/jobs/info/6ad251aec4290cef1412a12a?utm_campaign=1048&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 29 |
@@ -136,7 +137,7 @@ For a complete list, click the following sortable link below:
 | **[Kiewit](http://www.kiewit.com)** | **[Field/Office Engineer Intern - Kiewit Bridge and Marine District (Summer 2027)](https://jobright.ai/jobs/info/6a9b39242cdc5958f53eb7ee?utm_campaign=1048&utm_source=git)** | Mobile, AL, United States | On Site | Nov 29 |
 | ↳ | **[Field/Office Engineer Intern - Kiewit Bridge and Marine District (Summer 2027)](https://jobright.ai/jobs/info/6a9b7eaa1388387060598382?utm_campaign=1048&utm_source=git)** | Portland, OR, United States | On Site | Nov 29 |
 | **[Packaging Corporation of America](http://packagingcorp.com)** | **[Safety Intern Summer 2027](https://jobright.ai/jobs/info/6aa8a180e52865942acfcd1d?utm_campaign=1048&utm_source=git)** | Counce, TN, United States | On Site | Nov 29 |
-| **[Skanska](http://skanska.com)** | **[2027 Summer PE- Intern](https://jobright.ai/jobs/info/6aa0a2d9500b01124c77a2ba?utm_campaign=1048&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 29 |
+| **[Skanska](http://skanska.com)** | **[2027 Summer PE- Intern](https://jobright.ai/jobs/info/6aa0889d500b01124c779a5e?utm_campaign=1048&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 29 |
 | ↳ | **[2027 Summer PE- Intern](https://jobright.ai/jobs/info/6aa087f1dbc0e60e37e0e3f3?utm_campaign=1048&utm_source=git)** | San Antonio, TX, United States | On Site | Nov 29 |
 | **[Kiewit](http://www.kiewit.com)** | **[Engineering Intern - Kiewit Mining Group 2027](https://jobright.ai/jobs/info/6aef6b048022f8ddd319e3ec?utm_campaign=1048&utm_source=git)** | Gillette, WY, United States | On Site | Nov 29 |
 | ↳ | **[Field Engineer Intern - Heavy Civil - Central District (Summer 2027)](https://jobright.ai/jobs/info/6ad3abca810010ec72f5c72d?utm_campaign=1048&utm_source=git)** | Conway Springs, KS, United States | On Site | Nov 29 |
@@ -149,12 +150,11 @@ For a complete list, click the following sortable link below:
 | **[FlatironDragados](https://www.fdcorp.com)** | **[Field Engineer Intern](https://jobright.ai/jobs/info/6a7dffaa0cd4a0703257d086?utm_campaign=1048&utm_source=git)** | Morgan Hill, CA, United States | On Site | Nov 29 |
 | **[Kiewit](http://www.kiewit.com)** | **[Engineering Intern - Kiewit Mining Group 2027](https://jobright.ai/jobs/info/6af0b7d29f8e479a8bd011b3?utm_campaign=1048&utm_source=git)** | Soda Springs, ID, United States | On Site | Nov 29 |
 | **[Skanska](http://skanska.com)** | **[Heavy Civil Infrastructure Summer 2027 Internship](https://jobright.ai/jobs/info/6a7238c0e2b7476e7b2120a3?utm_campaign=1048&utm_source=git)** | Hyattsville, MD, United States | On Site | Nov 29 |
-| ↳ | **[Heavy Civil Infrastructure Summer 2027 Intern](https://jobright.ai/jobs/info/6a7b5fdebc05d77f2bdde88b?utm_campaign=1048&utm_source=git)** | Washington, DC, United States | On Site | Nov 29 |
-| ↳ | **[Heavy Civil Infrastructure Summer 2027 Internship](https://jobright.ai/jobs/info/6a7b520c77e6b569c61bfc49?utm_campaign=1048&utm_source=git)** | Alexandria, VA, United States | On Site | Nov 29 |
-| ↳ | **[Heavy Civil Infrastructure Summer 2027 Intern](https://jobright.ai/jobs/info/6a7deca6b56bea5779c02661?utm_campaign=1048&utm_source=git)** | Queens, NY, United States | On Site | Nov 29 |
-| ↳ | **[Heavy Civil Infrastructure Summer 2027 Intern](https://jobright.ai/jobs/info/6a7b374f77e6b569c61bf1b5?utm_campaign=1048&utm_source=git)** | Waltham, MA, United States | On Site | Nov 29 |
 | ↳ | **[Heavy Civil Infrastructure Summer 2027 Internship](https://jobright.ai/jobs/info/6a7b44e7bc05d77f2bddddc0?utm_campaign=1048&utm_source=git)** | Washington, DC, United States | On Site | Nov 29 |
+| ↳ | **[Heavy Civil Infrastructure Summer 2027 Intern](https://jobright.ai/jobs/info/6a7b374f77e6b569c61bf1b5?utm_campaign=1048&utm_source=git)** | Waltham, MA, United States | On Site | Nov 29 |
 | ↳ | **[Heavy Civil Infrastructure Summer 2027 Internship](https://jobright.ai/jobs/info/6a7238c3cb96192a3684cc18?utm_campaign=1048&utm_source=git)** | Outer Banks, North Carolina, United States | On Site | Nov 29 |
+| ↳ | **[Heavy Civil Infrastructure Summer 2027 Intern](https://jobright.ai/jobs/info/6a7deca6b56bea5779c02661?utm_campaign=1048&utm_source=git)** | Queens, NY, United States | On Site | Nov 29 |
+| ↳ | **[Heavy Civil Infrastructure Summer 2027 Intern](https://jobright.ai/jobs/info/6a7ddc34b56bea5779c021dd?utm_campaign=1048&utm_source=git)** | Providence, RI, United States | On Site | Nov 29 |
+| ↳ | **[Heavy Civil Infrastructure Summer 2027 Intern](https://jobright.ai/jobs/info/6a7b5fdebc05d77f2bdde88b?utm_campaign=1048&utm_source=git)** | Washington, DC, United States | On Site | Nov 29 |
 | ↳ | **[Heavy Civil Infrastructure Summer 2027 Internship](https://jobright.ai/jobs/info/6a7238b945b6af1c30dbd5fa?utm_campaign=1048&utm_source=git)** | Virginia Beach, VA, United States | On Site | Nov 29 |
-| ↳ | **[Heavy Civil Infrastructure Summer 2027 Internship](https://jobright.ai/jobs/info/6a7244f802d93145bf893a5c?utm_campaign=1048&utm_source=git)** | Orlando, FL, United States | On Site | Nov 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
