@@ -57,6 +57,21 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Xantium](http://www.xantium.co.uk)** | **[Quantitative Developer Intern](https://jobright.ai/jobs/info/6a836c871081a745e970f16f?utm_campaign=1048&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
+| **[Five Rings](https://fiverings.com)** | **[Summer 2027 - Trading Operations Engineer Intern](https://jobright.ai/jobs/info/6aa94b1eeff87f571fc98ed6?utm_campaign=1048&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
+| **[Entrust](http://www.entrust.com)** | **[Electrical Engineer Co-op](https://jobright.ai/jobs/info/6af46f333a9a26aee709d473?utm_campaign=1048&utm_source=git)** | Shakopee, MN, United States | On Site | Dec 24 |
+| **[Trilon](https://www.trilongroup.com/)** | **[Intern-Summer 2027](https://jobright.ai/jobs/info/6aab03dfc85610f4a4843103?utm_campaign=1048&utm_source=git)** | Freeport, IL, United States | On Site | Dec 24 |
+| ↳ | **[Intern-Summer 2027](https://jobright.ai/jobs/info/6aab03fac85610f4a484311e?utm_campaign=1048&utm_source=git)** | Rockford, IL, United States | On Site | Dec 24 |
+| ↳ | **[Intern-Summer 2027](https://jobright.ai/jobs/info/6aab03f040807b73bd3935ed?utm_campaign=1048&utm_source=git)** | West Union, IA, United States | On Site | Dec 24 |
+| ↳ | **[Intern-Summer 2027](https://jobright.ai/jobs/info/6aab03c776707040fb083a88?utm_campaign=1048&utm_source=git)** | Monroe, WI, United States | On Site | Dec 24 |
+| ↳ | **[Intern-Summer 2027](https://jobright.ai/jobs/info/6aab047a8e1bf0f764af7f4d?utm_campaign=1048&utm_source=git)** | Sheboygan, WI, United States | On Site | Dec 24 |
+| ↳ | **[Intern-Summer 2027](https://jobright.ai/jobs/info/6aab03cd8e1bf0f764af7eea?utm_campaign=1048&utm_source=git)** | Aurora, IL, United States | On Site | Dec 24 |
+| ↳ | **[Internship - Land Development](https://jobright.ai/jobs/info/6a98757faf954907d65737e1?utm_campaign=1048&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 24 |
+| ↳ | **[Intern-Summer 2027](https://jobright.ai/jobs/info/6aab03ebc85610f4a4843112?utm_campaign=1048&utm_source=git)** | Rochelle, IL, United States | On Site | Dec 24 |
+| ↳ | **[Intern-Summer 2027](https://jobright.ai/jobs/info/6aab03d040807b73bd3935d6?utm_campaign=1048&utm_source=git)** | Manchester, Iowa, United States | On Site | Dec 24 |
+| ↳ | **[Internship - Land Development](https://jobright.ai/jobs/info/6a98757add171c7285792607?utm_campaign=1048&utm_source=git)** | Springfield, MA, United States | Hybrid | Dec 24 |
+| **[Precision Custom Components, LLC](http://pcc-york.com)** | **[Intern](https://jobright.ai/jobs/info/6aaae3c94be87a72913a1fa5?utm_campaign=1048&utm_source=git)** | York, PA, United States | On Site | Dec 24 |
+| **[Solakair](https://www.solakair.com/)** | **[Mechanical Engineer Internship - Aircraft Drone Tech - Fremont,CA (Unpaid, Onsite, Part Time)](https://jobright.ai/jobs/info/6b2cdb5d01d02c0be7f10f60?utm_campaign=1048&utm_source=git)** | Fremont, CA, United States | On Site | Dec 24 |
 | **[Forward](https://www.forwardnetworks.com/)** | **[Productivity Engineering Intern](https://jobright.ai/jobs/info/6b1b105c33da2cbc90ec5457?utm_campaign=1048&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 24 |
 | ↳ | **[AI Engineering Intern](https://jobright.ai/jobs/info/6b1b444833da2cbc90ec6e8f?utm_campaign=1048&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 24 |
 | **[Inversion](https://www.inversionspace.com/)** | **[RF Engineer - Summer Internship 2027](https://jobright.ai/jobs/info/6acebd35680c80c8753be894?utm_campaign=1048&utm_source=git)** | Playa Vista, CA, United States | On Site | Dec 24 |
@@ -66,15 +81,16 @@ For a complete list, click the following sortable link below:
 | **[Hydromenta Systems](hydromentasystems.com)** | **[Mechanical Engineer Intern](https://jobright.ai/jobs/info/6b2cd3cd0e4c205d220a5101?utm_campaign=1048&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 24 |
 | **[Consolidated Precision Products Corp](http://www.cppcorp.com)** | **[Metallurgy Engineering Internship at CPP - Summer 2027 (Chittenango, NY)](https://jobright.ai/jobs/info/6b2cd30ea09435ffa5774065?utm_campaign=1048&utm_source=git)** | Chittenango, NY, United States | On Site | Dec 24 |
 | **[MechSpire](https://www.linkedin.com/company/92823876)** | **[Manufacturing Engineering Intern](https://jobright.ai/jobs/info/6b2cd2887906d2159fe4c64c?utm_campaign=1048&utm_source=git)** | Decatur, AL, United States | On Site | Dec 24 |
+| **[Intuitive](https://www.intuitive.com/)** | **[AI Research Intern](https://jobright.ai/jobs/info/6ae22357829a3bada160175f?utm_campaign=1048&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 23 |
+| ↳ | **[AI Research Intern](https://jobright.ai/jobs/info/6b2c877f3e6a59afa76ce52c?utm_campaign=1048&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 23 |
+| **[Cooper Standard](http://www.cooperstandard.com)** | **[Intern - Advanced Product Development](https://jobright.ai/jobs/info/6b1857a36e492f1d10aa870b?utm_campaign=1048&utm_source=git)** | Livonia, MI, United States | Hybrid | Dec 23 |
 | **[American Honda Motor Company, Inc.](https://www.honda.com)** | **[HRC Internship](https://jobright.ai/jobs/info/6b2c58b23e6a59afa76cd810?utm_campaign=1048&utm_source=git)** | Santa Clarita, CA, United States | On Site | Dec 23 |
-| **[Trimedx](https://trimedx.com/)** | **[BMET Intern](https://jobright.ai/jobs/info/6b2c9a857906d2159fe4bbdc?utm_campaign=1048&utm_source=git)** | Whittier, CA, United States | On Site | Dec 23 |
-| ↳ | **[BMET Intern](https://jobright.ai/jobs/info/6b2aa18790afa188b0bccda2?utm_campaign=1048&utm_source=git)** | West Bloomfield Township, MI, United States | On Site | Dec 23 |
+| **[Trimedx](https://trimedx.com/)** | **[Biomedical Engineering Intern (SKILLBRIDGE)](https://jobright.ai/jobs/info/6b208923999440b862fdcf30?utm_campaign=1048&utm_source=git)** | Winston-Salem, NC, United States | On Site | Dec 23 |
 | ↳ | **[Biomedical Engineering Intern](https://jobright.ai/jobs/info/6b0df001c5b0bc4826240176?utm_campaign=1048&utm_source=git)** | Biddeford, ME, United States | On Site | Dec 23 |
 | ↳ | **[Student Intern](https://jobright.ai/jobs/info/6b2a803f2c400b47be4a0efd?utm_campaign=1048&utm_source=git)** | Clinton Township, MI, United States | On Site | Dec 23 |
 | ↳ | **[Biomedical Engineering Intern](https://jobright.ai/jobs/info/6b2cae15b9c5ea21ace0e74b?utm_campaign=1048&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 23 |
-| ↳ | **[Biomedical Engineering Intern (SKILLBRIDGE)](https://jobright.ai/jobs/info/6b208923999440b862fdcf30?utm_campaign=1048&utm_source=git)** | Winston-Salem, NC, United States | On Site | Dec 23 |
-| **[Tremco CPG Inc.](https://www.tremcocpg.com)** | **[Construction Internship Program](https://jobright.ai/jobs/info/6b2aaa930f76006e96e0bb32?utm_campaign=1048&utm_source=git)** | Vaughan, ON, Canada | On Site | Dec 23 |
-| ↳ | **[Construction Internship Program](https://jobright.ai/jobs/info/6b2ae35f82ee6486b0b54234?utm_campaign=1048&utm_source=git)** | Beachwood, OH, United States | On Site | Dec 23 |
+| **[Tremco CPG Inc.](https://www.tremcocpg.com)** | **[Construction Internship Program](https://jobright.ai/jobs/info/6b2c7821c59bb841665fe025?utm_campaign=1048&utm_source=git)** | Beachwood, OH, United States | On Site | Dec 23 |
+| ↳ | **[Construction Internship Program](https://jobright.ai/jobs/info/6b2ac72a90afa188b0bce26d?utm_campaign=1048&utm_source=git)** | Vaughan, ON, Canada | On Site | Dec 23 |
 | ↳ | **[Construction Internship Program](https://jobright.ai/jobs/info/6b2c82ab7906d2159fe4b672?utm_campaign=1048&utm_source=git)** | Beachwood, OH, United States | Remote | Dec 23 |
 | **[Zymo Research Corp](https://www.zymoresearch.com)** | **[Research Intern – Chemistry](https://jobright.ai/jobs/info/6ae273d8829a3bada16052b8?utm_campaign=1048&utm_source=git)** | Tustin, CA, United States | On Site | Dec 23 |
 | **[Analog Devices](http://www.analog.com)** | **[AI and Agentic Engineering Intern (PhD)](https://jobright.ai/jobs/info/6b2c2d35c59bb841665fc306?utm_campaign=1048&utm_source=git)** | San Jose, CA, United States | On Site | Dec 23 |
@@ -82,9 +98,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Analog Design Engineer Intern](https://jobright.ai/jobs/info/6afe056a8cffea7c97c8f61d?utm_campaign=1048&utm_source=git)** | San Jose, CA, United States | On Site | Dec 23 |
 | ↳ | **[Analog Design Engineer Intern](https://jobright.ai/jobs/info/6b2c217b3e6a59afa76cbfa5?utm_campaign=1048&utm_source=git)** | Chandler, AZ, United States | On Site | Dec 23 |
 | ↳ | **[Analog Design Engineer Intern](https://jobright.ai/jobs/info/6aaa16ff09ae03adcace107a?utm_campaign=1048&utm_source=git)** | Wilmington, MA, United States | On Site | Dec 23 |
-| **[Sandia National Laboratories](http://www.sandia.gov/)** | **[Intern, R&D Undergraduate Summer - Ceramics and Materials Physics, Onsite](https://jobright.ai/jobs/info/6b2c38f2c59bb841665fc876?utm_campaign=1048&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 23 |
-| ↳ | **[Intern, R&D Undergraduate Summer - Mission Tech, Onsite](https://jobright.ai/jobs/info/6b2941e514df4cb6e63cf554?utm_campaign=1048&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 23 |
-| ↳ | **[Intern, Technical Undergraduate Summer - High-Energy-Density (HED) Experiments, Onsite](https://jobright.ai/jobs/info/6b2c3a59b9c5ea21ace0c34c?utm_campaign=1048&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 23 |
 | **[Talen Energy](https://www.talenenergy.com/)** | **[2027 Health, Safety, and Environmental Intern - Byesville, OH](https://jobright.ai/jobs/info/6b2ae89e0ca95bbbff87e772?utm_campaign=1048&utm_source=git)** | Byesville, OH, United States | On Site | Dec 23 |
 | **[Advance Auto Parts](https://shop.advanceautoparts.com)** | **[IT Network Intern](https://jobright.ai/jobs/info/6b2c0a39b9c5ea21ace0a77d?utm_campaign=1048&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 23 |
 | ↳ | **[Cybersecurity Intern](https://jobright.ai/jobs/info/6b2c0a38b9c5ea21ace0a77b?utm_campaign=1048&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 23 |
@@ -103,32 +116,32 @@ For a complete list, click the following sortable link below:
 | **[Genentech](http://gene.com)** | **[2027 Summer Intern - Synthetic Molecule Pharmaceutics](https://jobright.ai/jobs/info/6b2c58ceb9c5ea21ace0d079?utm_campaign=1048&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 23 |
 | ↳ | **[2027 Fall Intern -  Pharma Technical Development Program - Purification, Microbiology, and Virology (PMV)](https://jobright.ai/jobs/info/6b2ca28a3e6a59afa76cec5c?utm_campaign=1048&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 23 |
 | **[Parker Hannifin](http://www.parker.com)** | **[Hardware Engineering Intern](https://jobright.ai/jobs/info/6b2bf7827906d2159fe47938?utm_campaign=1048&utm_source=git)** | United States | On Site | Dec 23 |
-| ↳ | **[Intern Manufacturing Eng](https://jobright.ai/jobs/info/6b2bf776a09435ffa576f1ae?utm_campaign=1048&utm_source=git)** | Holly Springs, MS, United States | On Site | Dec 23 |
-| ↳ | **[Intern Manufacturing Engineering - HPS Otsego](https://jobright.ai/jobs/info/6ad2893ef04335fc70ed60de?utm_campaign=1048&utm_source=git)** | Otsego, MI, United States | On Site | Dec 23 |
-| ↳ | **[Fall 2026: Manufacturing Engineer Internship (Parker HAFD - Triad Dr)](https://jobright.ai/jobs/info/6af1d9151116f6f0a0762efa?utm_campaign=1048&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 23 |
-| ↳ | **[Fall 2026: Manufacturing Engineer Internship (Parker HAF - Triad Dr)](https://jobright.ai/jobs/info/6afdb878f3e7976cc6108118?utm_campaign=1048&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 23 |
 | ↳ | **[Manufacturing Engineering Intern](https://jobright.ai/jobs/info/6b2bf76d8933287d373367cf?utm_campaign=1048&utm_source=git)** | United States | On Site | Dec 23 |
 | ↳ | **[Mechanical Engineering Intern](https://jobright.ai/jobs/info/6b2bf771a09435ffa576f1a9?utm_campaign=1048&utm_source=git)** | United States | On Site | Dec 23 |
 | ↳ | **[Mechanical Engineering Intern](https://jobright.ai/jobs/info/6b2464d34f423626a864ee55?utm_campaign=1048&utm_source=git)** | Buffalo, NY, United States | On Site | Dec 23 |
+| ↳ | **[Fall 2026: Manufacturing Engineer Internship (Parker HAFD - Triad Dr)](https://jobright.ai/jobs/info/6af1d9151116f6f0a0762efa?utm_campaign=1048&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 23 |
 | ↳ | **[Manufacturing Engineering Intern](https://jobright.ai/jobs/info/6ae4e37eeab1f9673097dc55?utm_campaign=1048&utm_source=git)** | Moncks Corner, South Carolina, United States | On Site | Dec 23 |
+| ↳ | **[Fall 2026: Manufacturing Engineer Internship (Parker HAF - Triad Dr)](https://jobright.ai/jobs/info/6afdb878f3e7976cc6108118?utm_campaign=1048&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 23 |
+| ↳ | **[Intern Manufacturing Eng](https://jobright.ai/jobs/info/6b2bf776a09435ffa576f1ae?utm_campaign=1048&utm_source=git)** | Holly Springs, MS, United States | On Site | Dec 23 |
 | ↳ | **[Mechanical Engineering Intern (Fall Semester Position)](https://jobright.ai/jobs/info/6b24477779cb96bfd8bf1cca?utm_campaign=1048&utm_source=git)** | Sauget, IL, United States | On Site | Dec 23 |
 | ↳ | **[Intern Manufacturing Eng](https://jobright.ai/jobs/info/6afdf3d98cffea7c97c8ebb8?utm_campaign=1048&utm_source=git)** | North Hollywood, CA, United States | On Site | Dec 23 |
-| **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[Mechanical Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6ae36195d7424a2a828df3c0?utm_campaign=1048&utm_source=git)** | Arlington, VA, United States | On Site | Dec 23 |
-| ↳ | **[Mechanical Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6b047d794c822a415e671428?utm_campaign=1048&utm_source=git)** | Meridian, ID, United States | On Site | Dec 23 |
-| ↳ | **[Mechanical Engineering Intern - Spring 2027](https://jobright.ai/jobs/info/6b230b30d650a1260a42a081?utm_campaign=1048&utm_source=git)** | Gainesville, FL, United States | On Site | Dec 23 |
+| ↳ | **[Intern Manufacturing Engineering - HPS Otsego](https://jobright.ai/jobs/info/6ad2893ef04335fc70ed60de?utm_campaign=1048&utm_source=git)** | Otsego, MI, United States | On Site | Dec 23 |
+| **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[Mechanical Engineering Intern - Spring 2027](https://jobright.ai/jobs/info/6b230b30d650a1260a42a081?utm_campaign=1048&utm_source=git)** | Gainesville, FL, United States | On Site | Dec 23 |
 | ↳ | **[Mechanical Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6b29596c14df4cb6e63d03d8?utm_campaign=1048&utm_source=git)** | Baltimore, MD, United States | On Site | Dec 23 |
+| ↳ | **[Mechanical Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6b047d794c822a415e671428?utm_campaign=1048&utm_source=git)** | Meridian, ID, United States | On Site | Dec 23 |
+| ↳ | **[Mechanical Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6ae36195d7424a2a828df3c0?utm_campaign=1048&utm_source=git)** | Arlington, VA, United States | On Site | Dec 23 |
 | **[Fluor Corporation](http://www.fluor.com)** | **[Plumbing - Summer Internship (Centrus)](https://jobright.ai/jobs/info/6b2ca4eb3e6a59afa76cedbb?utm_campaign=1048&utm_source=git)** | Greenville, SC, United States | On Site | Dec 23 |
 | ↳ | **[Construction Engineering Aide - Summer Internship (SRPPF)](https://jobright.ai/jobs/info/6b2ca4f48933287d3733af22?utm_campaign=1048&utm_source=git)** | Aiken, SC, United States | On Site | Dec 23 |
-| ↳ | **[Mechanical Engineering - Summer Internship - Aiken (SRPPF)](https://jobright.ai/jobs/info/6b2ca4ebb9c5ea21ace0e593?utm_campaign=1048&utm_source=git)** | Aiken, SC, United States | On Site | Dec 23 |
 | ↳ | **[IT - Summer Internship (Centrus)](https://jobright.ai/jobs/info/6b2ca4eb3e6a59afa76cedbc?utm_campaign=1048&utm_source=git)** | Greenville, SC, United States | On Site | Dec 23 |
-| ↳ | **[HVAC - Summer Internship - Houston (Centrus)](https://jobright.ai/jobs/info/6b2ca4f43e6a59afa76cedc9?utm_campaign=1048&utm_source=git)** | Houston, TX, United States | On Site | Dec 23 |
-| ↳ | **[Quality - Summer Internship - Aiken (SRPPF)](https://jobright.ai/jobs/info/6b2ca4fcc59bb841665feb77?utm_campaign=1048&utm_source=git)** | Aiken, SC, United States | On Site | Dec 23 |
+| ↳ | **[Mechanical Engineering - Summer Internship - Aiken (SRPPF)](https://jobright.ai/jobs/info/6b2ca4ebb9c5ea21ace0e593?utm_campaign=1048&utm_source=git)** | Aiken, SC, United States | On Site | Dec 23 |
 | ↳ | **[Structural Engineering - Summer Internship (SRPPF)](https://jobright.ai/jobs/info/6b2ca4f18933287d3733af1d?utm_campaign=1048&utm_source=git)** | Greenville, SC, United States | On Site | Dec 23 |
 | ↳ | **[HSE Technician - Summer Internship (SRPPF)](https://jobright.ai/jobs/info/6b2ca4e7a09435ffa5773964?utm_campaign=1048&utm_source=git)** | Aiken, SC, United States | On Site | Dec 23 |
+| ↳ | **[HVAC - Summer Internship - Houston (Centrus)](https://jobright.ai/jobs/info/6b2ca4f43e6a59afa76cedc9?utm_campaign=1048&utm_source=git)** | Houston, TX, United States | On Site | Dec 23 |
+| ↳ | **[Quality - Summer Internship - Aiken (SRPPF)](https://jobright.ai/jobs/info/6b2ca4fcc59bb841665feb77?utm_campaign=1048&utm_source=git)** | Aiken, SC, United States | On Site | Dec 23 |
 | ↳ | **[Quality Control - Summer Internship - Piketon (Centrus)](https://jobright.ai/jobs/info/6b2ca4ea7906d2159fe4bf61?utm_campaign=1048&utm_source=git)** | Piketon, OH, United States | On Site | Dec 23 |
 | ↳ | **[Quality Control - Summer Internship - Piketon (Centrus)](https://jobright.ai/jobs/info/6b2ca4ea3e6a59afa76cedba?utm_campaign=1048&utm_source=git)** | Piketon, OH, United States | On Site | Dec 23 |
-| ↳ | **[Mechanical Engineering - Summer Internship (Centrus)](https://jobright.ai/jobs/info/6b2ca4e47906d2159fe4bf57?utm_campaign=1048&utm_source=git)** | Greenville, SC, United States | On Site | Dec 23 |
 | ↳ | **[Quality Engineering - Summer Internship - Houston (Centrus)](https://jobright.ai/jobs/info/6b2ca4eb7906d2159fe4bf66?utm_campaign=1048&utm_source=git)** | Houston, TX, United States | On Site | Dec 23 |
+| ↳ | **[Mechanical Engineering - Summer Internship (Centrus)](https://jobright.ai/jobs/info/6b2ca4e47906d2159fe4bf57?utm_campaign=1048&utm_source=git)** | Greenville, SC, United States | On Site | Dec 23 |
 | ↳ | **[Construction Engineering Aide - Summer Internship - Ohio (Centrus)](https://jobright.ai/jobs/info/6b2ca4ea3e6a59afa76cedb9?utm_campaign=1048&utm_source=git)** | Piketon, OH, United States | On Site | Dec 23 |
 | ↳ | **[Project Engineer - Summer Internship (Centrus)](https://jobright.ai/jobs/info/6b2ca4eeb9c5ea21ace0e596?utm_campaign=1048&utm_source=git)** | Houston, TX, United States | On Site | Dec 23 |
 | ↳ | **[Electrical/Civil Engineering - Summer Internship (SRPPF)](https://jobright.ai/jobs/info/6b2ca4e93e6a59afa76cedb7?utm_campaign=1048&utm_source=git)** | Aiken, SC, United States | On Site | Dec 23 |
@@ -136,25 +149,12 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Quality Assurance - Summer Internship - Houston (Centrus)](https://jobright.ai/jobs/info/6b2ca4f5a09435ffa577396f?utm_campaign=1048&utm_source=git)** | Houston, TX, United States | On Site | Dec 23 |
 | ↳ | **[Quality Engineering - Summer Internship - Greenville (Centrus)](https://jobright.ai/jobs/info/6b2ca4f87906d2159fe4bf70?utm_campaign=1048&utm_source=git)** | Greenville, SC, United States | On Site | Dec 23 |
 | **[Vantive](https://www.vantive.com)** | **[Engineering Intern](https://jobright.ai/jobs/info/6a9991b5551435518ebef335?utm_campaign=1048&utm_source=git)** | Mountain Home, AR, United States | On Site | Dec 23 |
-| **[Kimball Electronics](http://www.kimballelectronics.com)** | **[Operations Intern](https://jobright.ai/jobs/info/6ae4ddb977c09cb3bd4af9d4?utm_campaign=1048&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 23 |
-| ↳ | **[Automation Engineer Intern](https://jobright.ai/jobs/info/6ae4ddbad7424a2a828e96f2?utm_campaign=1048&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 23 |
+| **[Kimball Electronics](http://www.kimballelectronics.com)** | **[Automation Engineer Intern](https://jobright.ai/jobs/info/6ae4ddbad7424a2a828e96f2?utm_campaign=1048&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 23 |
+| ↳ | **[Operations Intern](https://jobright.ai/jobs/info/6ae4ddb977c09cb3bd4af9d4?utm_campaign=1048&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 23 |
 | **[Draper](https://www.draper.com)** | **[Acoustic and Vibration Technologies Intern (Summer 2027)](https://jobright.ai/jobs/info/6aceaf49680c80c8753be432?utm_campaign=1048&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 23 |
-| **[Thomas & Hutton](http://thomasandhutton.com)** | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa16e973272060a8e3efb1b?utm_campaign=1048&utm_source=git)** | Durham, NC, United States | On Site | Dec 23 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab28a8e8254c44790e5591b?utm_campaign=1048&utm_source=git)** | Chamblee, GA, United States | On Site | Dec 23 |
+| **[Thomas & Hutton](http://thomasandhutton.com)** | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab28a8e8254c44790e5591b?utm_campaign=1048&utm_source=git)** | Chamblee, GA, United States | On Site | Dec 23 |
 | ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab28a8a1e4847ddae914b14?utm_campaign=1048&utm_source=git)** | Buford, GA, United States | On Site | Dec 23 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab43171d2f5fbd604be2049?utm_campaign=1048&utm_source=git)** | Orlando, FL, United States | On Site | Dec 23 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ab12c7ef9692ca98b048007?utm_campaign=1048&utm_source=git)** | Greenville, SC, United States | On Site | Dec 23 |
 | ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa85c2d3a9f0a4fe6f18cbb?utm_campaign=1048&utm_source=git)** | Statesboro, GA, United States | On Site | Dec 23 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aabe0433d96632d741a8092?utm_campaign=1048&utm_source=git)** | Chattanooga, TN, United States | On Site | Dec 23 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6a9ad708fe45b8490f6048f3?utm_campaign=1048&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 23 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6abbe9aa92b2612ef0f8b8eb?utm_campaign=1048&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 23 |
 | ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6aa85c36930bff471a2a6cc3?utm_campaign=1048&utm_source=git)** | Savannah, GA, United States | On Site | Dec 23 |
-| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6ad8e969950ef68d5184b5ea?utm_campaign=1048&utm_source=git)** | Brunswick, GA, United States | On Site | Dec 23 |
-| **[Abridge](https://www.abridge.com)** | **[Research Scientist Intern](https://jobright.ai/jobs/info/6b2c59deb9c5ea21ace0d0a6?utm_campaign=1048&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[Pinnacle](https://pinnaclereliability.com)** | **[Engineering Intern](https://jobright.ai/jobs/info/6a90aa31d96ad228f12629c8?utm_campaign=1048&utm_source=git)** | Pasadena, TX, United States | On Site | Dec 23 |
-| **[Idaho National Laboratory](https://inl.gov)** | **[Nuclear Fuel Recycling Postdoctoral Researcher](https://jobright.ai/jobs/info/6b2c4c16b9c5ea21ace0c99f?utm_campaign=1048&utm_source=git)** | Idaho Falls, ID, United States | On Site | Dec 23 |
-| **[Horizon Lane](horizonlane.net)** | **[Facilities Engineering Intern](https://jobright.ai/jobs/info/6b2c92598933287d3733a9b9?utm_campaign=1048&utm_source=git)** | Andover, MA, United States | On Site | Dec 23 |
-| **[Intuitive](https://www.intuitive.com/)** | **[AI Research Intern](https://jobright.ai/jobs/info/6b2c877f3e6a59afa76ce52c?utm_campaign=1048&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 23 |
-| **[Casella Construction, Inc.](https://www.casellainc.com)** | **[Construction Summer Internship](https://jobright.ai/jobs/info/6b2c2157a09435ffa5770c01?utm_campaign=1048&utm_source=git)** | Northfield, VT, United States | On Site | Dec 23 |
-| **[Kiewit](http://www.kiewit.com)** | **[Field/Office Engineer Internship - Southern California District (Summer 2027) 1](https://jobright.ai/jobs/info/6b2c2348a09435ffa5770cb4?utm_campaign=1048&utm_source=git)** | Costa Mesa, CA, United States | On Site | Dec 23 |
+| ↳ | **[Civil Design Intern](https://jobright.ai/jobs/info/6abbe9aa92b2612ef0f8b8eb?utm_campaign=1048&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
