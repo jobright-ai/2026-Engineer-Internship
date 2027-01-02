@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Advance Auto Parts](https://shop.advanceautoparts.com)** | **[IT Network Intern](https://jobright.ai/jobs/info/6b2c0a39b9c5ea21ace0a77d?utm_campaign=1048&utm_source=git)** | Raleigh, NC, United States | On Site | Jan 02 |
+| ↳ | **[Cybersecurity Intern](https://jobright.ai/jobs/info/6b2c0a38b9c5ea21ace0a77b?utm_campaign=1048&utm_source=git)** | Raleigh, NC, United States | On Site | Jan 02 |
 | **[BioSpace](http://www.biospace.com/)** | **[Intern - Protein Quality Control](https://jobright.ai/jobs/info/6b38a5a92b2a00ec06fd1d8e?utm_campaign=1048&utm_source=git)** | Singapore, MI, United States | On Site | Jan 01 |
 | ↳ | **[Intern - Research Associate](https://jobright.ai/jobs/info/6b38a58958d1f68124157f03?utm_campaign=1048&utm_source=git)** | Singapore, MI, United States | On Site | Jan 01 |
 | **[Relling](https://rellingsystems.com)** | **[Manufacturing Engineering Intern](https://jobright.ai/jobs/info/6b38a31bdc2f7ffbf87dd35f?utm_campaign=1048&utm_source=git)** | San Francisco, CA, United States | On Site | Jan 01 |
@@ -64,28 +66,28 @@ For a complete list, click the following sortable link below:
 | **[RailPros](http://railpros.com)** | **[Traffic & Signals Civil Engineer Intern](https://jobright.ai/jobs/info/6b389d842b2a00ec06fd1d44?utm_campaign=1048&utm_source=git)** | Irvine, CA, United States | On Site | Jan 01 |
 | **[Wilson & Company, Inc., Engineers and Architects](http://www.wilsonco.com)** | **[College Intern](https://jobright.ai/jobs/info/6b25aac98adab3bec560b2c8?utm_campaign=1048&utm_source=git)** | Las Cruces, NM, United States | On Site | Jan 01 |
 | **[Ardurra](https://ardurra.com)** | **[Civil Engineering Intern](https://jobright.ai/jobs/info/6a95b6f39fcec5442372ea22?utm_campaign=1048&utm_source=git)** | Mesa, AZ, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern](https://jobright.ai/jobs/info/6a95affff28891320e85d3dd?utm_campaign=1048&utm_source=git)** | Knoxville, TN, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern](https://jobright.ai/jobs/info/6a95a8d8f28891320e85cfdf?utm_campaign=1048&utm_source=git)** | King of Prussia, PA, United States | On Site | Jan 01 |
 | ↳ | **[Civil Engineering Intern](https://jobright.ai/jobs/info/6a95b6fecabc9f6703e19616?utm_campaign=1048&utm_source=git)** | Nampa, ID, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern](https://jobright.ai/jobs/info/6a95a7f7f28891320e85cf6f?utm_campaign=1048&utm_source=git)** | King of Prussia, PA, United States | On Site | Jan 01 |
-| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a7edcabc9f6703e18efe?utm_campaign=1048&utm_source=git)** | Mesa, AZ, United States | On Site | Jan 01 |
-| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a7e6cabc9f6703e18efc?utm_campaign=1048&utm_source=git)** | Albuquerque, NM, United States | On Site | Jan 01 |
-| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a8e24c22023a07934e64?utm_campaign=1048&utm_source=git)** | Meridian, ID, United States | On Site | Jan 01 |
-| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6afcca59d86c15318a38e463?utm_campaign=1048&utm_source=git)** | Miami, FL, United States | On Site | Jan 01 |
-| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a8d9f28891320e85cfe1?utm_campaign=1048&utm_source=git)** | Phoenix, AZ, United States | On Site | Jan 01 |
-| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a7f5c8763a3a87ffb1e2?utm_campaign=1048&utm_source=git)** | Orlando, FL, United States | On Site | Jan 01 |
-| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6afcca6ae0cdcfc91142fcab?utm_campaign=1048&utm_source=git)** | Miami, FL, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern](https://jobright.ai/jobs/info/6a95affff28891320e85d3dd?utm_campaign=1048&utm_source=git)** | Knoxville, TN, United States | On Site | Jan 01 |
 | ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a8e24c22023a07934e65?utm_campaign=1048&utm_source=git)** | Knoxville, TN, United States | On Site | Jan 01 |
+| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a8e24c22023a07934e66?utm_campaign=1048&utm_source=git)** | Orlando, FL, United States | On Site | Jan 01 |
+| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a8d9f28891320e85cfe1?utm_campaign=1048&utm_source=git)** | Phoenix, AZ, United States | On Site | Jan 01 |
+| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a273f28891320e85cd89?utm_campaign=1048&utm_source=git)** | Albuquerque, NM, United States | On Site | Jan 01 |
+| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a8d2c8763a3a87ffb246?utm_campaign=1048&utm_source=git)** | Mesa, AZ, United States | On Site | Jan 01 |
 | ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95aebbf28891320e85d2d6?utm_campaign=1048&utm_source=git)** | Wenatchee, WA, United States | On Site | Jan 01 |
-| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b6e6cabc9f6703e1960a?utm_campaign=1048&utm_source=git)** | Nampa, ID, United States | On Site | Jan 01 |
-| ↳ | **[Water/Wastewater Intern](https://jobright.ai/jobs/info/6a95bcc94c22023a07935707?utm_campaign=1048&utm_source=git)** | Cherry Hill, NJ, United States | On Site | Jan 01 |
-| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b5ca3843db0159906b60?utm_campaign=1048&utm_source=git)** | Birmingham, AL, United States | On Site | Jan 01 |
-| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95aeb7c8763a3a87ffb569?utm_campaign=1048&utm_source=git)** | Charlotte, NC, United States | On Site | Jan 01 |
-| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b5cff28891320e85d6be?utm_campaign=1048&utm_source=git)** | Knoxville, TN, United States | On Site | Jan 01 |
-| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b0613843db01599068bf?utm_campaign=1048&utm_source=git)** | Huntsville, AL, United States | On Site | Jan 01 |
+| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6afcca59d86c15318a38e463?utm_campaign=1048&utm_source=git)** | Miami, FL, United States | On Site | Jan 01 |
+| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6a95a8e24c22023a07934e64?utm_campaign=1048&utm_source=git)** | Meridian, ID, United States | On Site | Jan 01 |
+| ↳ | **[Transportation Engineering Intern](https://jobright.ai/jobs/info/6afcca6ae0cdcfc91142fcab?utm_campaign=1048&utm_source=git)** | Miami, FL, United States | On Site | Jan 01 |
+| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b5c2c8763a3a87ffb936?utm_campaign=1048&utm_source=git)** | Buford, GA, United States | On Site | Jan 01 |
 | ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95bcc8c8763a3a87ffbb8d?utm_campaign=1048&utm_source=git)** | Ocala, FL, United States | On Site | Jan 01 |
-| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95aeb6cabc9f6703e19225?utm_campaign=1048&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
-| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b6ff4c22023a0793551e?utm_campaign=1048&utm_source=git)** | Miami, FL, United States | On Site | Jan 01 |
-| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b002f28891320e85d3e0?utm_campaign=1048&utm_source=git)** | Buford, GA, United States | On Site | Jan 01 |
+| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b5c89fcec5442372e9cf?utm_campaign=1048&utm_source=git)** | Nampa, ID, United States | On Site | Jan 01 |
+| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b6ea4c22023a0793550d?utm_campaign=1048&utm_source=git)** | Knoxville, TN, United States | On Site | Jan 01 |
+| ↳ | **[Water/Wastewater Intern](https://jobright.ai/jobs/info/6a95bdebcabc9f6703e198a6?utm_campaign=1048&utm_source=git)** | Cherry Hill, NJ, United States | On Site | Jan 01 |
+| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95aff5f28891320e85d3d1?utm_campaign=1048&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
+| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b0613843db01599068bf?utm_campaign=1048&utm_source=git)** | Huntsville, AL, United States | On Site | Jan 01 |
+| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95bcc9cabc9f6703e19831?utm_campaign=1048&utm_source=git)** | Miami, FL, United States | On Site | Jan 01 |
+| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95affa3843db015990688c?utm_campaign=1048&utm_source=git)** | Charlotte, NC, United States | On Site | Jan 01 |
+| ↳ | **[Water/Wastewater Engineering Intern](https://jobright.ai/jobs/info/6a95b5ca3843db0159906b60?utm_campaign=1048&utm_source=git)** | Birmingham, AL, United States | On Site | Jan 01 |
 | **[Greater St. Cloud](https://www.greaterstcloud.com/)** | **[Environmental Health and Safety (EHS)/Evironmental Social and Governance (ESG) Intern](https://jobright.ai/jobs/info/6b389731d5e448a481ebcf72?utm_campaign=1048&utm_source=git)** | St. Cloud, MN, United States | On Site | Jan 01 |
 | **[HealthFitness](http://www.healthfitness.com)** | **[Process Innovation & Automation Intern](https://jobright.ai/jobs/info/6b29c75f14df4cb6e63d4201?utm_campaign=1048&utm_source=git)** | Lake Forest, IL, United States | Hybrid | Jan 01 |
 | **[BioSpace](http://www.biospace.com/)** | **[Intern - Biotechnologist (Gene)](https://jobright.ai/jobs/info/6b388d0f6887318a209d571a?utm_campaign=1048&utm_source=git)** | Singapore, MI, United States | On Site | Jan 01 |
@@ -96,14 +98,14 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Electrical Engineering Internship or Co-Op (Fall 2027)](https://jobright.ai/jobs/info/6a957475dfb52f4cf300f4a5?utm_campaign=1048&utm_source=git)** | Cleveland, OH, United States | On Site | Jan 01 |
 | **[RTM Engineering Consultants](https://rtmec.com/)** | **[Career Fair and Internship Application](https://jobright.ai/jobs/info/6a2467de4239a43538880625?utm_campaign=1048&utm_source=git)** | Idaho | On Site | Jan 01 |
 | ↳ | **[Career Fair and Internship Application](https://jobright.ai/jobs/info/6a031c2522395b6dc6d9142a?utm_campaign=1048&utm_source=git)** | Davenport Office, Davenport, IA, US | On Site | Jan 01 |
+| ↳ | **[Career Fair and Internship Application](https://jobright.ai/jobs/info/6a5da583856af468ab011a0c?utm_campaign=1048&utm_source=git)** | Schaumburg, IL, United States | On Site | Jan 01 |
 | ↳ | **[Career Fair and Internship Application](https://jobright.ai/jobs/info/6a031c2622395b6dc6d9143f?utm_campaign=1048&utm_source=git)** | Fort Collins Office, Fort Collins, CO, US | On Site | Jan 01 |
+| ↳ | **[Career Fair and Internship Application](https://jobright.ai/jobs/info/6b13dfdd19a2251d9057ec39?utm_campaign=1048&utm_source=git)** | Lakewood, CO, United States | On Site | Jan 01 |
 | ↳ | **[Career Fair and Internship Application](https://jobright.ai/jobs/info/6a2467de4239a43538880623?utm_campaign=1048&utm_source=git)** | La Mesa Office, La Mesa, CA, US | On Site | Jan 01 |
 | ↳ | **[Career Fair and Internship Application](https://jobright.ai/jobs/info/6a031c2522395b6dc6d91430?utm_campaign=1048&utm_source=git)** | Overland Park Office, Overland Park, KS, US | On Site | Jan 01 |
-| ↳ | **[Career Fair and Internship Application](https://jobright.ai/jobs/info/6b13dfdd19a2251d9057ec39?utm_campaign=1048&utm_source=git)** | Lakewood, CO, United States | On Site | Jan 01 |
-| ↳ | **[Career Fair and Internship Application](https://jobright.ai/jobs/info/6a5da583856af468ab011a0c?utm_campaign=1048&utm_source=git)** | Schaumburg, IL, United States | On Site | Jan 01 |
 | **[BGE, Inc.](https://browngay.com)** | **[FRISCO - Structural Engineering - Transportation, Internship](https://jobright.ai/jobs/info/6b258922b389ac6326ac1b03?utm_campaign=1048&utm_source=git)** | Frisco, TX, United States | On Site | Jan 01 |
-| ↳ | **[DALLAS - Structural Engineering - Transportation, Internship](https://jobright.ai/jobs/info/6b258e8f8c05d77f41265fa0?utm_campaign=1048&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
 | ↳ | **[FORT WORTH - Public Works, Internship](https://jobright.ai/jobs/info/6b257f6a8adab3bec5609ce9?utm_campaign=1048&utm_source=git)** | Fort Worth, TX, United States | On Site | Jan 01 |
+| ↳ | **[DALLAS - Structural Engineering - Transportation, Internship](https://jobright.ai/jobs/info/6b258e8f8c05d77f41265fa0?utm_campaign=1048&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
 | **[Impulse Space](https://www.impulsespace.com)** | **[Development Test Engineering Intern (Summer 2027)](https://jobright.ai/jobs/info/6aa860eca77a53f5a157921f?utm_campaign=1048&utm_source=git)** | Redondo Beach, CA, United States | On Site | Jan 01 |
 | **[Atlas](https://www.oneatlas.com)** | **[Geotechnical Engineer Intern or Co-Op](https://jobright.ai/jobs/info/6aedfc25bd2f33eea72d5a16?utm_campaign=1048&utm_source=git)** | Louisville, KY, United States | On Site | Jan 01 |
 | **[UPS](http://www.ups.com)** | **[Summer 2027 Industrial Engineering Co-Op](https://jobright.ai/jobs/info/6b3892fd4d43cd23618d368b?utm_campaign=1048&utm_source=git)** | Louisville, KY, United States | On Site | Jan 01 |
@@ -115,7 +117,6 @@ For a complete list, click the following sortable link below:
 | **[Cell Signaling Technology (CST)](https://www.cellsignal.com)** | **[Environmental & Social Responsibility / Sustainability Internship](https://jobright.ai/jobs/info/6b3817e658d1f6812415737a?utm_campaign=1048&utm_source=git)** | Danvers, MA, United States | On Site | Jan 01 |
 | **[Terracon](https://www.terracon.com/about/foundation/)** | **[Materials Testing Intern](https://jobright.ai/jobs/info/6adb95aec5c64fa3d9cb02f0?utm_campaign=1048&utm_source=git)** | Savannah, GA, United States | On Site | Jan 01 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Forensic Analyst Intern](https://jobright.ai/jobs/info/6b381de1dc2f7ffbf87dc919?utm_campaign=1048&utm_source=git)** | San Diego, CA, United States | On Site | Jan 01 |
-| **[Chick-fil-A Western Center Blvd](https://zippyapp.com/biz/cfagrow)** | **[Intern - Electrical Engineering](https://jobright.ai/jobs/info/6b381441dc2f7ffbf87dc603?utm_campaign=1048&utm_source=git)** | Pittsburgh, PA, United States | On Site | Jan 01 |
 | **[MechNova](joinmechnova.com)** | **[Manufacturing Digital Systems Intern](https://jobright.ai/jobs/info/6b382d9558d1f6812415764c?utm_campaign=1048&utm_source=git)** | Boston, MA, United States | On Site | Jan 01 |
 | **[GBA](http://gbateam.com)** | **[Bridge Inspection Intern](https://jobright.ai/jobs/info/6b2578ee095adb918528539f?utm_campaign=1048&utm_source=git)** | Round Rock, TX, United States | On Site | Jan 01 |
 | **[Americo Financial Life and Annuity](http://americo.com)** | **[2027 Cybersecurity Intern](https://jobright.ai/jobs/info/6b12e7558871bada0e27d4e0?utm_campaign=1048&utm_source=git)** | Kansas City, MO, United States | On Site | Jan 01 |
@@ -136,25 +137,24 @@ For a complete list, click the following sortable link below:
 | **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[Electrical Engineering (Substation) Intern - Winter/Spring 2027](https://jobright.ai/jobs/info/6b1b0b8c62673928271bbafa?utm_campaign=1048&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Jan 01 |
 | **[WSP](http://www.wsp.com/)** | **[Industrial Hygienist Intern – Summer 2027](https://jobright.ai/jobs/info/6aff51e8aea17e3f50eafa03?utm_campaign=1048&utm_source=git)** | Jacksonville, FL, United States | On Site | Jan 01 |
 | **[Littelfuse](http://www.littelfuse.com)** | **[R&D Engineering Intern](https://jobright.ai/jobs/info/6b007e043a9a0230ab027c5e?utm_campaign=1048&utm_source=git)** | Rapid City, SD, United States | On Site | Jan 01 |
-| **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6b25b1c4095adb91852871d9?utm_campaign=1048&utm_source=git)** | Minneapolis, MN, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6ae22b4805a39c3e2c7176f4?utm_campaign=1048&utm_source=git)** | Raleigh, NC, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6a97146ab22f636c81415b5f?utm_campaign=1048&utm_source=git)** | Brentwood, TN, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6ae22b59eb7e8f715a60b152?utm_campaign=1048&utm_source=git)** | Greensboro, NC, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6acd5de1002e496d4bef206e?utm_campaign=1048&utm_source=git)** | Lakewood, CO, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6aa8290a654b2a9424cfb17e?utm_campaign=1048&utm_source=git)** | Lisle, IL, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6b21bfab3e9ec7da8310dd43?utm_campaign=1048&utm_source=git)** | Portland, OR, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6b0dd7df621caf01dbd9eee2?utm_campaign=1048&utm_source=git)** | Irvine, CA, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6af232e8905985ccaa40a86b?utm_campaign=1048&utm_source=git)** | Atlanta, GA, United States | On Site | Jan 01 |
+| **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6abc281fb23c6fb2b81a5925?utm_campaign=1048&utm_source=git)** | Worcester, MA, United States | On Site | Jan 01 |
 | ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6ad254e1f04335fc70ed4d2d?utm_campaign=1048&utm_source=git)** | Columbus, OH, United States | On Site | Jan 01 |
 | ↳ | **[Construction Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6b1345ba64a918e3999fa1dc?utm_campaign=1048&utm_source=git)** | West Palm Beach, FL, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6af232e8905985ccaa40a86b?utm_campaign=1048&utm_source=git)** | Atlanta, GA, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6ae22b59eb7e8f715a60b152?utm_campaign=1048&utm_source=git)** | Greensboro, NC, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6ae22b4805a39c3e2c7176f4?utm_campaign=1048&utm_source=git)** | Raleigh, NC, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6b21bfab3e9ec7da8310dd43?utm_campaign=1048&utm_source=git)** | Portland, OR, United States | On Site | Jan 01 |
 | ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6afddb0d8cffea7c97c8d957?utm_campaign=1048&utm_source=git)** | Tempe, AZ, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6abc281fb23c6fb2b81a5925?utm_campaign=1048&utm_source=git)** | Worcester, MA, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6b074f2a20135524ca72bbc1?utm_campaign=1048&utm_source=git)** | Mooresville, NC, United States | On Site | Jan 01 |
-| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6aa074ebdbc0e60e37e0dc76?utm_campaign=1048&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
 | ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6aff71de6f4ca73dfeb442ee?utm_campaign=1048&utm_source=git)** | Onalaska, WI, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6b074f2a20135524ca72bbc1?utm_campaign=1048&utm_source=git)** | Mooresville, NC, United States | On Site | Jan 01 |
 | ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6b2eaea5a1c613142a3b2337?utm_campaign=1048&utm_source=git)** | South Jordan, UT, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6b0dd7df621caf01dbd9eee2?utm_campaign=1048&utm_source=git)** | Irvine, CA, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6aa8290a654b2a9424cfb17e?utm_campaign=1048&utm_source=git)** | Lisle, IL, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6b2b2d46fa9450e2fd07e8d2?utm_campaign=1048&utm_source=git)** | Brentwood, TN, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6aa074ebdbc0e60e37e0dc76?utm_campaign=1048&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6acd5de1002e496d4bef206e?utm_campaign=1048&utm_source=git)** | Lakewood, CO, United States | On Site | Jan 01 |
+| ↳ | **[Civil Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6b25b1c4095adb91852871d9?utm_campaign=1048&utm_source=git)** | Minneapolis, MN, United States | On Site | Jan 01 |
 | ↳ | **[Geotechnical Engineering Intern- Summer 2027](https://jobright.ai/jobs/info/6afca4ede0cdcfc91142e4eb?utm_campaign=1048&utm_source=git)** | New York, NY, United States | On Site | Jan 01 |
 | ↳ | **[Water Resources Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6ae288af829a3bada1605c31?utm_campaign=1048&utm_source=git)** | Brentwood, TN, United States | On Site | Jan 01 |
 | **[Apogee Enterprises, Inc.](http://www.apog.com/)** | **[Summer Intern - Process Engineer](https://jobright.ai/jobs/info/6ae277a905a39c3e2c71aaf1?utm_campaign=1048&utm_source=git)** | Cincinnati, OH, United States | On Site | Jan 01 |
-| **[Los Alamos National Laboratory](http://www.lanl.gov)** | **[Post-Bachelor's Internship - Earth and Environmental Science](https://jobright.ai/jobs/info/6b1bbbc89423f19b53a054b3?utm_campaign=1048&utm_source=git)** | Los Alamos, NM, United States | On Site | Jan 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
